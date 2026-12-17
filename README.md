@@ -1,16 +1,14 @@
-## Hi there 👋
+# LAENA Design Studio
 
-<!--
-**laenadesignstudio/laenadesignstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An independent studio creating brand identities, websites and digital experiences for growing businesses.
 
-Here are some ideas to get you started:
+## Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- UI/UX design for apps, dashboards and websites
+- Website design and development
+- Branding and graphic design
+- Social media creatives
+
+## Our approach
+
+A focused brief, a defined scope, collaborative reviews and a clear handover.
